@@ -1,4 +1,4 @@
-#creating DB
+--creating DB
 create database git_DB;
-#creating Schema
+--creating Schema
 create schema git_DB.git_schema;
